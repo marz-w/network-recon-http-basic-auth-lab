@@ -13,7 +13,7 @@ A hands-on cybersecurity checkpoint demonstrating network reconnaissance against
 
 ## 📖 Project Overview
 
-This project documents a guided network security exercise across two virtual machines — a Windows Server running IIS and a Kali Linux attacker/analysis host. The goal was to build practical, hands-on understanding of core reconnaissance techniques (host discovery, port scanning, DNS enumeration), then demonstrate — end-to-end — why serving authentication over plain HTTP is a real security risk, not just a theoretical one.
+This project documents a guided network security exercise across two virtual machines, a Windows Server running IIS and a Kali Linux attacker/analysis host. The goal was to build practical, hands-on understanding of core reconnaissance techniques (host discovery, port scanning, DNS enumeration), then demonstrate end-to-end, why serving authentication over plain HTTP is a real security risk, not just a theoretical one.
 
 **Exercises completed:**
 1. **Network reconnaissance** — host discovery, port scanning (`nmap`), and DNS enumeration (`nslookup`, `dig`) against lab targets.
